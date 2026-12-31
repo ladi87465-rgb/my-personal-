@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
+    url("images/background.png") center/cover no-repeat;
+}
+
+.content {
+    max-width: 750px;
+    width: 100%;
+    animation: appear 1.5s ease;
+}
+
+.small-title {
+    color: #d6b65b;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1, h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #e8c66a;
+}
+
+h1 {
+    font-size: clamp(45px, 9vw, 75px);
+}
+
+h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.card {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 1px solid #d6b65b;
+    border-radius: 18px;
+    background: rgba(0,0,0,.55);
+    box-shadow: 0 0 25px #d6b65b25;
+}
+
+p {
+    color: #f1dfb4;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 15px 8px;
+    padding: 13px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #080808;
+    background: linear-gradient(135deg,#f5df94,#b88a2e);
+    transition: .4s;
+}
+
+.btn:hover {
+    color: #e8c66a;
+    background: transparent;
+    border: 1px solid #e8c66a;
+    box-shadow: 0 0 20px #d6b65b;
+}
+
+footer {
+    color: #d6b65b;
+    margin-top: 35px;
+    font-size: 12px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:600px) {
+    h2 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+.carousel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 30px auto;
+}
+
+.carousel img {
+    width: 65%;
+    max-width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border: 2px solid #d6b65b;
+    border-radius: 18px;
+    box-shadow: 0 0 25px #d6b65b55;
+}
+
+.carousel button {
+    background: #d6b65b;
+    color: black;
+    border: none;
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+@media(max-width: 500px) {
+    .carousel img {
+        height: 240px;
+    }
+}
+
+/* Different backgrounds for every page */
+
+.page1 {
+    background: linear-gradient(#0008, #0009),
+    url("images/bg1.jpg") center/cover no-repeat;
+}
+
+.page2 {
+    background: linear-gradient(#0008, #0009),
+    url("images/bg2.jpg") center/cover no-repeat;
+}
+
+.page3 {
+    background: linear-gradient(#0008, #0009),
+    url("images/bg3.jpg") center/cover no-repeat;
+}
+
+.page4 {
+    background: linear-gradient(#0008, #0009),
+    url("images/bg4.jpg") center/cover no-repeat;
+}
+
+.page5 {
+    background: linear-gradient(#0008, #0009),
+    url("images/bg5.jpg") center/cover no-repeat;
+}
+
+.page6 {
+    background: linear-gradient(#0008, #0009),
+    url("images/bg6.jpg") center/cover no-repeat;
+}
+
+/* LUXURY BLACK & GOLDEN THEME */
+
+body {
+    background-color: #050505;
+    color: #f5d47a;
+    font-family: Georgia, serif;
+}
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+    background:
+        radial-gradient(circle at top, #5c451b55, transparent 45%),
+        linear-gradient(135deg, #000000, #17120a, #000000);
+    color: #f5d47a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: #ffd76a;
+    text-shadow: 0 0 12px #d6a638;
+}
+
+p {
+    color: #fff0c2;
+    line-height: 1.8;
+}
+
+button, .btn {
+    background: linear-gradient(135deg, #f7d77b, #b88624);
+    color: #090909;
+    border: 1px solid #ffe6a0;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #e5bd55;
+}
+
+img {
+    border: 2px solid #d6ad50;
+    border-radius: 15px;
+    max-width: 100%;
+}
+
+.page {
+    box-shadow: inset 0 0 60px #d6a63822;
+}
+
+/* GOLDEN FALLING STARS */
+
+.star {
+    position: fixed;
+    top: -20px;
+    color: #ffd700;
+    font-size: 18px;
+    pointer-events: none;
+    z-index: 9999;
+    animation: fallingStar 5s linear forwards;
+    text-shadow: 0 0 10px gold;
+}
+
+@keyframes fallingStar {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* GOLDEN GLOWING BORDER */
+
+.page {
+    position: relative;
+    overflow: hidden;
+}
+
+.page h1,
+.page h2 {
+    animation: goldenGlow 2s infinite alternate;
+}
+
+@keyframes goldenGlow {
+    from {
+        text-shadow: 0 0 5px #d4af37;
+    }
+
+    to {
+        text-shadow: 0 0 20px #ffd700,
+                     0 0 35px #d4af37;
+    }
+}
+
+/* TEXT ANIMATION */
+
+.page p {
+    animation: fadeText 2s ease-in-out;
+}
+
+@keyframes fadeText {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PAGE 7 WISH DESIGN */
+
+.page7 {
+    padding: 30px 15px;
+    min-height: 100vh;
+    height: auto;
+}
+
+.wish-box {
+    max-width: 750px;
+    width: 100%;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid #d6ad50;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.75);
+    box-shadow: 0 0 25px #d6ad5060;
+}
+
+.wish-box p {
+    font-size: 17px;
+    line-height: 2;
+    margin: 22px 0;
+}
+
+.poetry {
+    border-top: 1px solid #d6ad50;
+    border-bottom: 1px solid #d6ad50;
+    padding: 15px 5px;
+    margin: 25px 0;
+}
+
+.poetry p {
+    color: #ffe7a6;
+    font-size: 19px;
+}
+
+.wish-box h3 {
+    color: #ffd700;
+}
